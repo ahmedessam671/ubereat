@@ -1,0 +1,42 @@
+:root {
+  /* Colors - Modern delivery app palette */
+  --color-primary: #FF4500; /* Vibrant Orange like Talabat/BiteSquad */
+  --color-primary-hover: #E03E00;
+  --color-secondary: #00CC99; /* Mint green for success/accents */
+  
+  --color-text-main: #1C1C1C;
+  --color-text-muted: #6B6B76;
+  --color-text-invert: #FFFFFF;
+  
+  --color-bg-base: #F7F7F9; /* Off-white for app background */
+  --color-bg-surface: #FFFFFF; /* White for cards */
+  --color-border: #EAEAEA;
+  --color-error: #FF3B30;
+
+  /* Typography */
+  --font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+
+  /* Shadows for depth */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+  
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease-in-out;
+  --transition-normal: 0.3s ease;
+}

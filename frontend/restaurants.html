@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant - Wasal</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/variables.css">
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/pages/restaurants.css">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Navbar mounted here via JS -->
+        <div id="navbar-placeholder"></div>
+
+        <!-- Main Content -->
+        <main class="content">
+            <div id="restaurant-loader" class="loader mt-4"></div>
+            <div id="restaurant-error" class="alert alert-error hidden container mt-4"></div>
+
+            <div id="restaurant-content" class="hidden">
+                <!-- Restaurant Header Banner -->
+                <section class="restaurant-header">
+                    <img id="header-img" src="" alt="Restaurant Banner" class="header-img">
+                    <div class="header-overlay">
+                        <div class="container">
+                            <h1 id="header-name" class="header-name">Menu</h1>
+                            <p id="header-desc" class="header-desc">Loading details...</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Menu Section -->
+                <section class="menu-section container mt-4">
+                    <h2>Menu Items</h2>
+                    <div class="menu-grid mt-3" id="menu-grid">
+                        <!-- Menu items injected here via JS -->
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Core Scripts -->
+    <script src="./js/api.js"></script>
+    <script src="./js/auth.js"></script>
+    <script src="./js/cart.js"></script>
+    <!-- Components -->
+    <script src="./js/components/navbar.js"></script>
+    <!-- Page Logic -->
+    <script src="./js/pages/restaurants.js"></script>
+</body>
+</html>

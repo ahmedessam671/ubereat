@@ -1,0 +1,145 @@
+/* Checkout Specific Styles */
+
+.bg-subtle {
+  background-color: var(--color-bg-base);
+}
+
+.p-lg {
+  padding: var(--spacing-lg);
+}
+
+.my-3 {
+  margin-top: var(--spacing-lg);
+  margin-bottom: var(--spacing-lg);
+}
+
+.border-subtle {
+  border: none;
+  border-top: 1px solid var(--color-border);
+}
+
+.checkout-layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+@media (min-width: 992px) {
+  .checkout-layout {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  
+  .checkout-form-section {
+    flex: 1;
+  }
+  
+  .checkout-summary-section {
+    width: 380px;
+    position: sticky;
+    top: calc(80px + var(--spacing-lg));
+  }
+}
+
+/* Payment Options */
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: border-color var(--transition-fast);
+}
+
+.payment-option:hover {
+  border-color: var(--color-primary);
+}
+
+.payment-option input[type="radio"]:disabled + span {
+  cursor: not-allowed;
+}
+
+/* Items List miniature */
+.checkout-items-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.checkout-item {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-sm) 0;
+  border-bottom: 1px dashed var(--color-border);
+  font-size: 0.875rem;
+}
+
+.checkout-item:last-child {
+  border-bottom: none;
+}
+
+.checkout-item-name {
+  font-weight: 500;
+  color: var(--color-text-main);
+  max-width: 70%;
+}
+
+.checkout-item-qty {
+  color: var(--color-text-muted);
+}
+
+/* Summary Row (Reused somewhat from Cart) */
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-sm);
+  font-size: 1rem;
+}
+
+.summary-divider {
+  border: none;
+  border-top: 1px solid var(--color-border);
+  margin: var(--spacing-md) 0;
+}
+
+.summary-total {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-text-main);
+  margin-bottom: 0;
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  background-color: var(--color-secondary);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  margin: 0 auto;
+}
+
+/* Loader in button via auth.css reuse ideally, duplicating needed rule here: */
+button[disabled] .btn-text {
+  display: none;
+}
+button:not([disabled]) .loader {
+  display: none !important;
+}
+.btn-primary .loader {
+  border-color: rgba(255, 255, 255, 0.3);
+  border-top-color: #fff;
+}

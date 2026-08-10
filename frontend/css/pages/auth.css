@@ -1,0 +1,61 @@
+/* Auth Page Specific Styles */
+.bg-auth {
+  background-color: var(--color-bg-base);
+}
+
+.auth-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card {
+  max-width: 440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: var(--spacing-xl);
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+.link-primary {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.link-primary:hover {
+  color: var(--color-primary-hover);
+  text-decoration: underline;
+}
+
+.alert {
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-md);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.alert-error {
+  background-color: rgba(255, 59, 48, 0.1);
+  color: var(--color-error);
+  border: 1px solid rgba(255, 59, 48, 0.2);
+}
+
+/* Button Loading State */
+button[disabled] .btn-text {
+  display: none;
+}
+button:not([disabled]) .loader {
+  display: none !important;
+}
+
+/* Loader variant for buttons */
+.btn-primary .loader {
+  border-color: rgba(255, 255, 255, 0.3);
+  border-top-color: #fff;
+  width: 20px;
+  height: 20px;
+}

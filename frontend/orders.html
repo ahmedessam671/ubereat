@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders - Wasal</title>
+    <link rel="stylesheet" href="./css/variables.css">
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/pages/orders.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <div id="navbar-placeholder"></div>
+
+        <main class="content">
+            <div class="container mb-4">
+                <h1 class="page-title">My Orders</h1>
+                
+                <div id="orders-loader" class="loader mt-4"></div>
+                <div id="orders-error" class="alert alert-error hidden mt-4"></div>
+
+                <div id="orders-content" class="hidden mt-3">
+                    <div class="orders-list" id="orders-list">
+                        <!-- Injected via JS -->
+                    </div>
+                </div>
+
+                <!-- Empty State -->
+                <div id="orders-empty" class="hidden text-center mt-4">
+                    <h3 class="text-muted">You haven't placed any orders yet.</h3>
+                    <a href="/frontend/index.html" class="btn btn-primary mt-2">Find Food</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="./js/api.js"></script>
+    <script src="./js/auth.js"></script>
+    <script src="./js/cart.js"></script>
+    <script src="./js/components/navbar.js"></script>
+    <script src="./js/pages/orders.js"></script>
+</body>
+</html>
